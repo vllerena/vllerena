@@ -14,7 +14,7 @@ export const HERO = {
     'HubSpot a medida.',
   ],
   intro:
-    'Soy Victor Llerena, ingeniero de sistemas y desarrollador fullstack. CRM & AI Manager en Impulse, partner Diamond de HubSpot, y creador de los productos API de Stackea Labs.',
+    'Soy Victor Llerena, ingeniero de sistemas y desarrollador fullstack. CRM & AI Manager en Impulse, Elite Partner de HubSpot, y creador de los productos API de Stackea Labs.',
   proof: [
     '+6 años construyendo software',
     '+15 implementaciones de CRM',
@@ -124,14 +124,14 @@ export const CARDS = [
     accent: 'primary',
   },
   {
-    id: 'farmaorden',
-    kicker: 'SAAS · FARMACIAS',
-    title: 'FarmaOrden',
-    status: 'En staging',
-    tone: 'info',
+    id: 'geiner',
+    kicker: 'CLIENTE · MARCA PERSONAL',
+    title: 'Geiner Medina',
+    status: LIVE,
+    tone: 'ok',
     summary:
-      'Control operativo para cadenas de boticas: cada sol y cada caja de medicamento atribuidos a una persona, aunque se caiga internet.',
-    stack: ['Laravel 13', 'Vue 3 + Inertia', 'PWA offline'],
+      'Marca personal de un desarrollador inmobiliario, con su evento al frente y un CRM propio para cada contacto.',
+    stack: ['Next.js 16', 'Payload CMS 3', 'PostgreSQL'],
     accent: 'violet',
   },
   {
@@ -157,14 +157,14 @@ export const CARDS = [
     accent: 'primary',
   },
   {
-    id: 'doctia',
-    kicker: 'IA · RAG CON CITAS',
-    title: 'Doctia',
-    status: 'Demo funcional',
-    tone: 'info',
+    id: 'sfeperu',
+    kicker: 'LANDING · CONVERSIÓN',
+    title: 'SFE Perú',
+    status: LIVE,
+    tone: 'ok',
     summary:
-      'IA que responde sobre los documentos de tu empresa citando la fuente, respeta permisos y pide aprobación antes de actuar.',
-    stack: ['Python', 'pgvector', 'LangGraph'],
+      'Landing de conversión para un sistema de facturación electrónica: ni una cifra inventada, y el Libro de Reclamaciones que exige la ley.',
+    stack: ['Next.js 14', 'TypeScript', 'PostgreSQL'],
     accent: 'violet',
   },
 ];

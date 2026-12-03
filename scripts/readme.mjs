@@ -31,7 +31,7 @@ ${btn('email', 'mailto:hola@victorllerena.com', 'hola@victorllerena.com')}
 
 ### Sobre mí
 
-Soy ingeniero de sistemas y llevo más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, el primer partner Diamond de HubSpot en Perú, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
+Soy ingeniero de sistemas y llevo más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, Elite Partner de HubSpot, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
 
 **Trabajo desde el problema, no desde la herramienta:** antes de elegir stack, entiendo cómo vende, cobra y atiende el negocio, y construyo para el equipo que lo va a usar.
 
@@ -60,8 +60,8 @@ Casi todo mi código vive en repositorios privados, de clientes y de producto. C
 
 <p align="center">
 ${card('podoplus', `${P}podoplus-app`, 'Podoplus — plataforma para una cadena de 17 centros podológicos. En producción.')}${card('disena', `${P}disena-app`, 'Diseña Estudio Dental — sistema integral para una clínica odontológica. En producción.')}
-${card('farmaorden', `${P}farmaorden`, 'FarmaOrden — control operativo para cadenas de boticas. En staging.')}${card('arkgamer', `${P}ark-gamer-store`, 'Ark Gamer Store — tienda de cómputo con configurador de PC en 3D. En producción.')}
-${card('atiende', `${P}atiende`, 'Atiende — libro de reclamaciones virtual. En producción.')}${card('doctia', `${P}doctia`, 'Doctia — asistente de IA que responde citando la fuente. Demo funcional.')}
+${card('geiner', `${P}geiner-medina`, 'Geiner Medina — sitio de marca personal con CRM propio para un desarrollador inmobiliario. En producción.')}${card('arkgamer', `${P}ark-gamer-store`, 'Ark Gamer Store — tienda de cómputo con configurador de PC en 3D. En producción.')}
+${card('atiende', `${P}atiende`, 'Atiende — libro de reclamaciones virtual. En producción.')}${card('sfeperu', `${P}sfe-peru-landing`, 'SFE Perú — landing de conversión con Libro de Reclamaciones. En producción.')}
 </p>
 
 <p align="center"><a href="${SITE}/proyectos"><b>Ver todos los casos →</b></a></p>
@@ -84,7 +84,7 @@ ${full('stack', 'Stack: frontend y móvil, backend y datos, nube, CRM e IA')}
 
 | Periodo | Rol | Dónde |
 |---|---|---|
-| feb 2026 – hoy | **CRM & AI Manager** | Impulse · HubSpot Diamond Partner |
+| feb 2026 – hoy | **CRM & AI Manager** | Impulse · HubSpot Elite Partner |
 | mar 2025 – ene 2026 | CRM & Marketing Automation Leader | Protecso · HubSpot Gold Partner |
 | mar 2022 – mar 2025 | Full Stack & HubSpot Developer | Impulse |
 | 2019 – 2021 | Full Stack Developer | Primeros proyectos: facturación electrónica, apps móviles y sistemas a medida |

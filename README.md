@@ -14,7 +14,7 @@
 
 ### Sobre mí
 
-Soy ingeniero de sistemas y llevo más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, el primer partner Diamond de HubSpot en Perú, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
+Soy ingeniero de sistemas y llevo más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, Elite Partner de HubSpot, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
 
 **Trabajo desde el problema, no desde la herramienta:** antes de elegir stack, entiendo cómo vende, cobra y atiende el negocio, y construyo para el equipo que lo va a usar.
 
@@ -43,8 +43,8 @@ Casi todo mi código vive en repositorios privados, de clientes y de producto. C
 
 <p align="center">
 <a href="https://victorllerena.com/proyectos/podoplus-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-podoplus-dark.svg"><img src="assets/generated/card-podoplus-light.svg" width="49.9%" alt="Podoplus — plataforma para una cadena de 17 centros podológicos. En producción."></picture></a><a href="https://victorllerena.com/proyectos/disena-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-disena-dark.svg"><img src="assets/generated/card-disena-light.svg" width="49.9%" alt="Diseña Estudio Dental — sistema integral para una clínica odontológica. En producción."></picture></a>
-<a href="https://victorllerena.com/proyectos/farmaorden"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-farmaorden-dark.svg"><img src="assets/generated/card-farmaorden-light.svg" width="49.9%" alt="FarmaOrden — control operativo para cadenas de boticas. En staging."></picture></a><a href="https://victorllerena.com/proyectos/ark-gamer-store"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-arkgamer-dark.svg"><img src="assets/generated/card-arkgamer-light.svg" width="49.9%" alt="Ark Gamer Store — tienda de cómputo con configurador de PC en 3D. En producción."></picture></a>
-<a href="https://victorllerena.com/proyectos/atiende"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-atiende-dark.svg"><img src="assets/generated/card-atiende-light.svg" width="49.9%" alt="Atiende — libro de reclamaciones virtual. En producción."></picture></a><a href="https://victorllerena.com/proyectos/doctia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-doctia-dark.svg"><img src="assets/generated/card-doctia-light.svg" width="49.9%" alt="Doctia — asistente de IA que responde citando la fuente. Demo funcional."></picture></a>
+<a href="https://victorllerena.com/proyectos/geiner-medina"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-geiner-dark.svg"><img src="assets/generated/card-geiner-light.svg" width="49.9%" alt="Geiner Medina — sitio de marca personal con CRM propio para un desarrollador inmobiliario. En producción."></picture></a><a href="https://victorllerena.com/proyectos/ark-gamer-store"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-arkgamer-dark.svg"><img src="assets/generated/card-arkgamer-light.svg" width="49.9%" alt="Ark Gamer Store — tienda de cómputo con configurador de PC en 3D. En producción."></picture></a>
+<a href="https://victorllerena.com/proyectos/atiende"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-atiende-dark.svg"><img src="assets/generated/card-atiende-light.svg" width="49.9%" alt="Atiende — libro de reclamaciones virtual. En producción."></picture></a><a href="https://victorllerena.com/proyectos/sfe-peru-landing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/card-sfeperu-dark.svg"><img src="assets/generated/card-sfeperu-light.svg" width="49.9%" alt="SFE Perú — landing de conversión con Libro de Reclamaciones. En producción."></picture></a>
 </p>
 
 <p align="center"><a href="https://victorllerena.com/proyectos"><b>Ver todos los casos →</b></a></p>
@@ -67,7 +67,7 @@ Casi todo mi código vive en repositorios privados, de clientes y de producto. C
 
 | Periodo | Rol | Dónde |
 |---|---|---|
-| feb 2026 – hoy | **CRM & AI Manager** | Impulse · HubSpot Diamond Partner |
+| feb 2026 – hoy | **CRM & AI Manager** | Impulse · HubSpot Elite Partner |
 | mar 2025 – ene 2026 | CRM & Marketing Automation Leader | Protecso · HubSpot Gold Partner |
 | mar 2022 – mar 2025 | Full Stack & HubSpot Developer | Impulse |
 | 2019 – 2021 | Full Stack Developer | Primeros proyectos: facturación electrónica, apps móviles y sistemas a medida |
