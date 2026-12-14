@@ -31,7 +31,7 @@ ${btn('email', 'mailto:hola@victorllerena.com', 'hola@victorllerena.com')}
 
 ### Sobre mí
 
-Soy ingeniero de sistemas y llevo más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, Elite Partner de HubSpot, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
+Soy **Full Stack Developer y HubSpot Developer** en Cajamarca, Perú, para empresas de Latinoamérica. Ingeniero de sistemas con más de 6 años construyendo software. Hoy soy **CRM & AI Manager en Impulse**, Elite Partner de HubSpot, donde diseño arquitecturas de CRM, integraciones y agentes de IA para empresas de LATAM. En paralelo construyo **[Stackea Labs](https://stackealabs.com)**, mi marca de productos API para el mercado peruano.
 
 **Trabajo desde el problema, no desde la herramienta:** antes de elegir stack, entiendo cómo vende, cobra y atiende el negocio, y construyo para el equipo que lo va a usar.
 
