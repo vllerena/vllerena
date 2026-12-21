@@ -39,7 +39,7 @@ ${full('proof', '+6 años construyendo software · +15 implementaciones de HubSp
 
 **Lo que aporto a un equipo**
 
-- **CRM y RevOps** — arquitectura e implementación de HubSpot Enterprise, automatización y reporting. 11 certificaciones vigentes de HubSpot Academy.
+- **CRM y RevOps** — arquitectura e implementación de HubSpot Enterprise, automatización y reporting. 12 certificaciones vigentes de HubSpot Academy.
 - **Integraciones** — APIs, webhooks y middleware entre CRM, ERP, ecommerce, POS, WhatsApp y facturación SUNAT.
 - **Producto fullstack** — de la base de datos al deploy: Laravel o NestJS, React, Vue o Next.js, PostgreSQL, multi-tenant.
 - **IA aplicada** — agentes con tool calling, MCP y automatización con n8n, con revisión humana donde importa.
@@ -99,10 +99,11 @@ ${full('stack', 'Stack: frontend y móvil, backend y datos, nube, CRM e IA')}
 
 ### Certificaciones
 
-**HubSpot Academy — 11 vigentes**
+**HubSpot Academy — 12 vigentes**
 
 | Certificación | Vigencia |
 |---|---|
+| Revenue Operations | dic 2026 – ene 2029 |
 | Solutions Partner | oct 2026 – nov 2028 |
 | AEO Fundamentals | oct 2026 – nov 2028 |
 | HubSpot Architecture I: Data Models and APIs | nov 2026 – dic 2027 |
@@ -131,10 +132,10 @@ ${full('stack', 'Stack: frontend y móvil, backend y datos, nube, CRM e IA')}
 | Cisco Networking Academy | CCNA Routing & Switching: Principios básicos de routing y switching | 2018 |
 
 <details>
-<summary><b>Formación complementaria</b> — 30 cursos más</summary>
+<summary><b>Formación complementaria</b> — 29 cursos más</summary>
 <br>
 
-- **HubSpot Academy, ciclos anteriores** — Marketing Hub Software, Service Hub Software, Revenue Operations, CMS Hub for Marketers, CMS for Developers, Inbound Marketing, Inbound Sales, Marketing Hub Implementation, Sales Hub Implementation, Objectives-Based Onboarding, Salesforce Integration.
+- **HubSpot Academy, ciclos anteriores** — Marketing Hub Software, Service Hub Software, CMS Hub for Marketers, CMS for Developers, Inbound Marketing, Inbound Sales, Marketing Hub Implementation, Sales Hub Implementation, Objectives-Based Onboarding, Salesforce Integration.
 - **IA y WhatsApp** — Creación de chatbots para WhatsApp con base de datos e IA (Blumbit, 2025).
 - **Udemy** — Ecommerce con Laravel, Livewire, Tailwind y Alpine · Tiendas virtuales con WordPress y WooCommerce · JavaScript Moderno: guía para dominar el lenguaje · JavaScript Moderno: +20 proyectos · PHP y MySQL desde cero (2020–2024).
 - **DevTalles** — Dart: de cero hasta los detalles · JavaScript Moderno (2023–2024).
