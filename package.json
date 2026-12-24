@@ -5,7 +5,8 @@
   "description": "Genera las piezas SVG del README de perfil con el design system de victorllerena.com",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "readme": "node scripts/readme.mjs"
+    "readme": "node scripts/readme.mjs",
+    "cifras": "node scripts/cifras.mjs"
   },
   "dependencies": {
     "opentype.js": "1.3.4"

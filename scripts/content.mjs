@@ -157,14 +157,14 @@ export const CARDS = [
     accent: 'primary',
   },
   {
-    id: 'sfeperu',
-    kicker: 'SITIO COMERCIAL · SEO',
-    title: 'SFE Perú',
+    id: 'concreta',
+    kicker: 'CRM · AGENTES DE IA',
+    title: 'Concreta CRM',
     status: LIVE,
     tone: 'ok',
     summary:
-      'Sitio comercial de un sistema de facturación electrónica: ni una cifra inventada, con blog y páginas por rubro.',
-    stack: ['Next.js 15', 'TypeScript', 'Tailwind CSS'],
+      'Mi propio CRM: embudo, WhatsApp, cobros, API de integraciones y una IA que propone datos que una persona aprueba.',
+    stack: ['NestJS 11', 'React 19', 'PostgreSQL', 'Claude'],
     accent: 'violet',
   },
 ];
