@@ -5,5 +5,5 @@ if not exist .preview mkdir .preview
 echo %date% %time%> .preview\cifras.log
 node scripts\cifras.mjs >> .preview\cifras.log 2>&1
 set RC=%errorlevel%
-echo salida %RC%>> .preview\cifras.log
+>> .preview\cifras.log echo salida %RC%
 exit /b %RC%
