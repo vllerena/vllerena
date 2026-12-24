@@ -113,14 +113,14 @@ export const CARDS = [
     accent: 'cyan',
   },
   {
-    id: 'disena',
-    kicker: 'SALUD · CLÍNICA DENTAL',
-    title: 'Diseña Estudio Dental',
+    id: 'cartamozo',
+    kicker: 'RESTAURANTES · MULTI-TENANT',
+    title: 'Carta Mozo',
     status: LIVE,
     tone: 'ok',
     summary:
-      'Historia clínica con odontograma, agenda, laboratorio, caja y facturación SUNAT, pensado para el iPad del consultorio.',
-    stack: ['Laravel', 'Vue 3', 'MySQL'],
+      'La carta por QR, los mozos y la caja de un restaurante en el celular. Un solo sistema para todos, cada uno con su diseño.',
+    stack: ['Next.js 16', 'Prisma 7', 'PostgreSQL', 'Web Push'],
     accent: 'primary',
   },
   {
@@ -158,13 +158,13 @@ export const CARDS = [
   },
   {
     id: 'sfeperu',
-    kicker: 'LANDING · CONVERSIÓN',
+    kicker: 'SITIO COMERCIAL · SEO',
     title: 'SFE Perú',
     status: LIVE,
     tone: 'ok',
     summary:
-      'Landing de conversión para un sistema de facturación electrónica: ni una cifra inventada, y el Libro de Reclamaciones que exige la ley.',
-    stack: ['Next.js 14', 'TypeScript', 'PostgreSQL'],
+      'Sitio comercial de un sistema de facturación electrónica: ni una cifra inventada, con blog y páginas por rubro.',
+    stack: ['Next.js 15', 'TypeScript', 'Tailwind CSS'],
     accent: 'violet',
   },
 ];

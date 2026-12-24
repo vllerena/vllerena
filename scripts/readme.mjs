@@ -59,9 +59,9 @@ ${card('avisa', 'https://avisa.stackealabs.com', 'Avisa — eventos de negocio c
 Casi todo mi código vive en repositorios privados, de clientes y de producto. Cada tarjeta lleva al caso completo.
 
 <p align="center">
-${card('podoplus', `${P}podoplus-app`, 'Podoplus — plataforma para una cadena de 17 centros podológicos. En producción.')}${card('disena', `${P}disena-app`, 'Diseña Estudio Dental — sistema integral para una clínica odontológica. En producción.')}
+${card('podoplus', `${P}podoplus-app`, 'Podoplus — plataforma para una cadena de 17 centros podológicos. En producción.')}${card('cartamozo', `${P}carta-mozo`, 'Carta Mozo — carta QR, mozos y caja para restaurantes. En producción.')}
 ${card('geiner', `${P}geiner-medina`, 'Geiner Medina — sitio de marca personal con CRM propio para un desarrollador inmobiliario. En producción.')}${card('arkgamer', `${P}ark-gamer-store`, 'Ark Gamer Store — tienda de cómputo con configurador de PC en 3D. En producción.')}
-${card('atiende', `${P}atiende`, 'Atiende — libro de reclamaciones virtual. En producción.')}${card('sfeperu', `${P}sfe-peru-landing`, 'SFE Perú — landing de conversión con Libro de Reclamaciones. En producción.')}
+${card('atiende', `${P}atiende`, 'Atiende — libro de reclamaciones virtual. En producción.')}${card('sfeperu', `${P}sfe-peru-landing`, 'SFE Perú — sitio comercial de facturación electrónica, con blog y páginas por rubro. En producción.')}
 </p>
 
 <p align="center"><a href="${SITE}/proyectos"><b>Ver todos los casos →</b></a></p>
